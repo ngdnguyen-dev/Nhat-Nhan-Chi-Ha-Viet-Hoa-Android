@@ -2,7 +2,7 @@
 
 # ☯️ Việt Hóa Nhất Nhân Chi Hạ Android — Full 100% Tiếng Việt (异人之下 / The Outcast)
 
-**Bản Việt hóa đầy đủ cho game *Nhất Nhân Chi Hạ* (*异人之下* / *Hitori no Shita* / *The Outcast Mobile* — `com.tencent.uc`) trên MỌI thiết bị Android: dịch 100% văn bản có dấu, đồng bộ font Palatino, Việt hóa hình ảnh & hiệu ứng VFX, căn chỉnh bố cục chuẩn — tải file `.zip` giải nén chép đè là chơi ngay, KHÔNG chỉnh sửa APK gốc.**
+**Bản Việt hóa đầy đủ cho game *Nhất Nhân Chi Hạ* (*异人之下* / *Hitori no Shita* / *The Outcast Mobile* — `com.tencent.uc`) trên MỌI thiết bị Android: dịch 100% văn bản có dấu chuẩn xưng hô nguyên tác, đồng bộ font tiếng Việt sắc nét, Việt hóa hình ảnh & hiệu ứng VFX, căn chỉnh bố cục chuẩn — tải file `.zip` giải nén chép đè là chơi ngay, KHÔNG chỉnh sửa APK gốc.**
 
 [![Version](https://img.shields.io/badge/Phiên%20bản%20tài%20nguyên-1.0.100.1011-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest)
 [![Platform](https://img.shields.io/badge/Nền%20tảng-Mọi%20Android%20(8%20–%2015%2B)-0078D4?style=for-the-badge&logo=android&logoColor=white)](#-hướng-dẫn-cài-đặt-chi-tiết-cho-mọi-android)
@@ -55,7 +55,7 @@
 | **Gói ứng dụng (Package)** | `com.tencent.uc` (Bản Trung Quốc chính thức — Tencent / MoreFun Studios) |
 | **Phiên bản tài nguyên** | **`1.0.100.1011`** (cập nhật mới nhất) |
 | **Thiết bị hỗ trợ** | Mọi điện thoại / máy tính bảng **Android 8 – Android 15+** |
-| **Phạm vi Việt hóa** | **100% có dấu**: 43.000+ chuỗi hội thoại/UI/cốt truyện, font Palatino, 34 gói hình ảnh/thư pháp/VFX |
+| **Phạm vi Việt hóa** | **100% có dấu**: 43.000+ chuỗi hội thoại/UI/cốt truyện/tương tác, font chữ tiếng Việt đồng bộ, 43 gói hình ảnh/thư pháp/VFX |
 
 ---
 
@@ -63,7 +63,7 @@
 
 <div align="center">
 
-| 🖥️ Màn Hình Đăng Nhập (Font Palatino sắc nét, 0 lỗi ô vuông) | 🏙️ Sảnh Chính (Bố cục cân đối, 100% Tiếng Việt) |
+| 🖥️ Màn Hình Đăng Nhập (Font tiếng Việt sắc nét, 0 lỗi ô vuông) | 🏙️ Sảnh Chính (Bố cục cân đối, 100% Tiếng Việt) |
 | :---: | :---: |
 | ![Màn hình đăng nhập Việt hóa](./images/preview_login.jpg) | ![Sảnh chính Việt hóa](./images/preview_lobby.jpg) |
 
@@ -73,10 +73,10 @@
 
 ## ✨ Tính Năng Nổi Bật
 
-- 🇻🇳 **Việt hóa 100% có dấu chuẩn nguyên tác *Nhất Nhân Chi Hạ***: Toàn bộ giao diện, cốt truyện, hội thoại, kỹ năng, Bát Kỳ Kỹ, hướng dẫn tân thủ, cài đặt, cửa hàng, thư, bảng xếp hạng & phụ đề (**43.000+ dòng dịch**).
-- 🔤 **Đồng bộ 100% Font chữ Tiếng Việt sắc nét**: Dùng bộ font **Palatino Linotype** chuẩn dấu tiếng Việt cho cả văn bản trong game lẫn hình ảnh tiêu đề — **không lỗi ô vuông `□`**, không chữ to chữ nhỏ.
+- 🇻🇳 **Việt hóa 100% có dấu chuẩn nguyên tác *Nhất Nhân Chi Hạ***: Toàn bộ giao diện, cốt truyện, hội thoại (đã rà soát chuẩn toàn bộ xưng hô giữa các nhân vật), thoại nổi & nút tương tác NPC trong màn, kỹ năng, Bát Kỳ Kỹ, hướng dẫn tân thủ, cài đặt, cửa hàng, thư, bảng xếp hạng & phụ đề (**43.000+ dòng dịch**).
+- 🔤 **Đồng bộ 100% Font chữ Tiếng Việt sắc nét**: Hỗ trợ đầy đủ dấu tiếng Việt trên toàn bộ giao diện, bảng thưởng, số & đơn vị (`vạn`, `ức`, số chương/đội hình) — **không lỗi ô vuông `□`**, không mất chữ hay chữ to chữ nhỏ.
 - 🎨 **Việt hóa cả Hình ảnh, Thư pháp & Hiệu ứng VFX**: Tiêu đề đăng nhập, tên trang phục thư pháp (`KẺ DỌN DẸP`, `BÌNH MINH`, `KHÔI LỖI BỈ NGẠN`...), con dấu `ĐÃ SỞ HỮU`, chữ chiêu thức chiến đấu, bậc hạng, hiệu ứng chuyển tab `Mạo Hiểm ☯ Tỷ Thí` — **không còn nháy chữ tiếng Trung**.
-- 📐 **Tối ưu lại bố cục UI cho tiếng Việt**: Tự động co giãn thông minh, sửa xuống dòng giữa chừng ở phụ đề cốt truyện, cân đối thanh tab Cửa Hàng và nút Sảnh chính không bị tràn hay chồng chữ.
+- 📐 **Tối ưu lại bố cục UI cho tiếng Việt**: Tự động co giãn thông minh, sửa xuống dòng mượt mà ở phụ đề cốt truyện, cân đối thanh tab Cửa Hàng, thanh ping và nút Sảnh chính không bị tràn hay chồng chữ.
 - 🛡️ **Giữ nguyên tệp cài đặt APK gốc**: Chỉ cập nhật tệp tài nguyên trong thư mục `Android/data/com.tencent.uc/files/`, cài đặt nhanh gọn trên mọi thiết bị Android.
 
 ---
@@ -94,7 +94,7 @@
 
 ### 🔽 Bước 1: Tải file Việt hóa `.zip`
 1. Nhấn vào trang [**Releases mới nhất**](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest).
-2. Kéo xuống mục **Assets** và bấm tải file **`NhatNhanChiHa_VietHoa_Android_v1.0.100.1011.zip`** (~219 MB).
+2. Kéo xuống mục **Assets** và bấm tải file **`NhatNhanChiHa_VietHoa_Android_v1.0.100.1011.zip`** (~233 MB).
 
 ---
 
@@ -106,7 +106,7 @@ Android/
 └── data/
     └── com.tencent.uc/
         └── files/
-            ├── AssetsBundle/ ... (đầy đủ 294 gói tài nguyên, 2 hotfix, update_res)
+            ├── AssetsBundle/ ... (đầy đủ 304 gói tài nguyên, 2 hotfix, update_res)
             └── Config/Language/I18NTranslation_CN.bytes
 ```
 
