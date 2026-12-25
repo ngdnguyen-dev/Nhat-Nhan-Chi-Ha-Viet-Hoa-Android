@@ -4,7 +4,7 @@
 
 **Bản Việt hóa đầy đủ cho game *Nhất Nhân Chi Hạ* (*异人之下* / *Hitori no Shita* / *The Outcast Mobile* — `com.tencent.uc`) trên MỌI thiết bị Android: dịch 100% văn bản có dấu chuẩn xưng hô nguyên tác, đồng bộ font tiếng Việt sắc nét, Việt hóa hình ảnh & hiệu ứng VFX, căn chỉnh bố cục chuẩn — tải file `.zip` giải nén chép đè là chơi ngay, KHÔNG chỉnh sửa APK gốc.**
 
-[![Version](https://img.shields.io/badge/Phiên%20bản%20tài%20nguyên-1.0.200.2011-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest)
+[![Version](https://img.shields.io/badge/Phiên%20bản%20tài%20nguyên-1.0.200.2012-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest)
 [![Platform](https://img.shields.io/badge/Nền%20tảng-Mọi%20Android%20(8%20–%2015%2B)-0078D4?style=for-the-badge&logo=android&logoColor=white)](#-hướng-dẫn-cài-đặt-chi-tiết-cho-mọi-android)
 [![Progress](https://img.shields.io/badge/Việt%20Hóa-100%25%20Chữ%20%2B%20Ảnh%20%2B%20Hiệu%20Ứng-orange?style=for-the-badge)](#-tính-năng-nổi-bật)
 [![Downloads](https://img.shields.io/github/downloads/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/total?label=Lượt%20tải&style=for-the-badge&color=8957e5)](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest)
@@ -53,7 +53,7 @@
 | :--- | :--- |
 | **Tên trò chơi** | **Nhất Nhân Chi Hạ** (*异人之下* / *The Outcast Mobile* / *Hitori no Shita*) |
 | **Gói ứng dụng (Package)** | `com.tencent.uc` (Bản Trung Quốc chính thức — Tencent / MoreFun Studios) |
-| **Phiên bản tài nguyên** | **`1.0.200.2011`** (cập nhật mới nhất) |
+| **Phiên bản tài nguyên** | **`1.0.200.2012`** (cập nhật mới nhất) |
 | **Thiết bị hỗ trợ** | Mọi điện thoại / máy tính bảng **Android 8 – Android 15+** |
 | **Phạm vi Việt hóa** | **100% có dấu**: 43.300+ chuỗi hội thoại/UI/cốt truyện/tương tác, font chữ tiếng Việt đồng bộ, đầy đủ ảnh/thư pháp/VFX & sự kiện mới |
 
@@ -84,7 +84,7 @@
 ## 📋 Chuẩn Bị Trước Khi Cài
 
 1. 📱 Đã cài đặt game **Nhất Nhân Chi Hạ** bản gốc (`com.tencent.uc`) trên máy Android.
-2. 📶 Mở game gốc lần đầu, **chờ game tải xong toàn bộ tài nguyên cập nhật** và kiểm tra góc trên bên trái màn hình đăng nhập đã đúng **`Phiên bản tài nguyên: 1.0.200.2011`** (nếu chưa tới hãy để game cập nhật xong rồi mới cài Việt hóa).
+2. 📶 Mở game gốc lần đầu, **chờ game tải xong toàn bộ tài nguyên cập nhật** và kiểm tra góc trên bên trái màn hình đăng nhập đã đúng **`Phiên bản tài nguyên: 1.0.200.2012`** (nếu chưa tới hãy để game cập nhật xong rồi mới cài Việt hóa).
 3. ❌ **Thoát hẳn game và vuốt tắt hoàn toàn khỏi danh sách ứng dụng chạy ngầm (đa nhiệm)** trước khi sao chép tệp.
 4. 💾 Bộ nhớ trong còn trống ít nhất **1,2 GB** để tải và giải nén file `.zip`.
 
@@ -94,7 +94,7 @@
 
 ### 🔽 Bước 1: Tải file Việt hóa `.zip`
 1. Nhấn vào trang [**Releases mới nhất**](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest).
-2. Kéo xuống mục **Assets** và bấm tải file **`NhatNhanChiHa_VietHoa_Android_v1.0.200.2011.zip`** (~451 MB).
+2. Kéo xuống mục **Assets** và bấm tải file **`NhatNhanChiHa_VietHoa_Android_v1.0.200.2012.zip`** (~451 MB).
 
 ---
 
@@ -126,7 +126,7 @@ Hãy chọn **1 trong 3 cách** dưới đây phù hợp nhất với máy Andro
 
 #### 🔵 Cách 2: Cài trực tiếp trên điện thoại bằng **ZArchiver** *(Dành cho Android 8 / 9 / 10 / 11 / 12)*
 1. Tải ứng dụng **ZArchiver** miễn phí trên CH Play.
-2. Mở ZArchiver → vào thư mục **`Download`**, chạm vào file **`NhatNhanChiHa_VietHoa_Android_v1.0.200.2011.zip`** → chọn **Giải nén tại đây (Extract here)** (hoặc chọn **Giải nén...** rồi dán thẳng ở gốc **Bộ nhớ thiết bị**).
+2. Mở ZArchiver → vào thư mục **`Download`**, chạm vào file **`NhatNhanChiHa_VietHoa_Android_v1.0.200.2012.zip`** → chọn **Giải nén tại đây (Extract here)** (hoặc chọn **Giải nén...** rồi dán thẳng ở gốc **Bộ nhớ thiết bị**).
 3. Nếu giải nén tại `Download`, bạn sẽ thấy thư mục **`Android`**:
    - Nhấn giữ vào thư mục **`Android`** → chọn **Sao chép (Copy)**.
    - Quay ra thư mục gốc **Bộ nhớ thiết bị (Device memory)** → nhấn nút **Dán (Paste)** tròn màu xanh ở góc dưới bên phải.
@@ -151,7 +151,7 @@ Hãy chọn **1 trong 3 cách** dưới đây phù hợp nhất với máy Andro
 ---
 
 ### 🎮 Bước 3: Mở Game & Trải Nghiệm
-- Mở **Nhất Nhân Chi Hạ** lên → ngay màn hình chờ sẽ hiện logo **NHẤT NHÂN CHI HẠ**, `Phiên bản tài nguyên: 1.0.200.2011`, nút **Bắt Đầu** và toàn bộ sảnh, cửa hàng, cốt truyện, chiến đấu bằng tiếng Việt có dấu sắc nét!
+- Mở **Nhất Nhân Chi Hạ** lên → ngay màn hình chờ sẽ hiện logo **NHẤT NHÂN CHI HẠ**, `Phiên bản tài nguyên: 1.0.200.2012`, nút **Bắt Đầu** và toàn bộ sảnh, cửa hàng, cốt truyện, chiến đấu bằng tiếng Việt có dấu sắc nét!
 
 ---
 
@@ -164,8 +164,8 @@ Khi chơi một thời gian, nếu bị quay lại tiếng Trung thì sẽ rơi 
 
 | Tình huống | Dấu hiệu nhận biết | Cách khắc phục nhanh |
 | :--- | :--- | :--- |
-| **1. Bấm nhầm Sửa lỗi / game tải lại cùng phiên bản** | Góc trên trái màn hình đăng nhập vẫn là **`1.0.200.2011`** | Đóng hẳn game khỏi đa nhiệm → **chép đè lại đúng file `.zip` `v1.0.200.2011`** theo Bước 2 là khôi phục 100% ngay lập tức! |
-| **2. Game vừa cập nhật bản vá / hotfix mới từ Tencent** | Game yêu cầu tải thêm vài trăm KB – vài chục MB và số phiên bản tài nguyên tăng lên (VD: `1.0.200.2011`+) | 1. Để game tự cập nhật xong phiên bản mới rồi đóng hẳn game.<br>2. **Không chép đè lại file `.zip` của bản cũ**.<br>3. Quay lại trang [**Releases**](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest) này tải gói `.zip` mới nhất khớp đúng số phiên bản tài nguyên rồi giải nén chép đè lại là xong! |
+| **1. Bấm nhầm Sửa lỗi / game tải lại cùng phiên bản** | Góc trên trái màn hình đăng nhập vẫn là **`1.0.200.2012`** | Đóng hẳn game khỏi đa nhiệm → **chép đè lại đúng file `.zip` `v1.0.200.2012`** theo Bước 2 là khôi phục 100% ngay lập tức! |
+| **2. Game vừa cập nhật bản vá / hotfix mới từ Tencent** | Game yêu cầu tải thêm vài trăm KB – vài chục MB và số phiên bản tài nguyên tăng lên (VD: `1.0.200.2012`+) | 1. Để game tự cập nhật xong phiên bản mới rồi đóng hẳn game.<br>2. **Không chép đè lại file `.zip` của bản cũ**.<br>3. Quay lại trang [**Releases**](https://github.com/ngdnguyen-dev/Nhat-Nhan-Chi-Ha-Viet-Hoa-Android/releases/latest) này tải gói `.zip` mới nhất khớp đúng số phiên bản tài nguyên rồi giải nén chép đè lại là xong! |
 
 *(Bạn nên bấm nút ⭐ **Star** và 👁️ **Watch → Releases only** ở góc trên trang GitHub này để nhận thông báo ngay khi có bản Việt hóa cập nhật cho hotfix mới!)*
 
@@ -180,7 +180,7 @@ Kiểm tra 3 nguyên nhân phổ biến sau:
 <ul>
   <li><b>Chưa đóng hẳn game</b> trước khi chép đè → hãy vuốt tắt game hoàn toàn khỏi đa nhiệm rồi chép đè lại.</li>
   <li><b>Chép nhầm đường dẫn</b> (ví dụ lỡ dán tạo thành <code>Android/Android/data/...</code>) → kiểm tra lại trong gốc Bộ nhớ trong phải là <code>Android/data/com.tencent.uc/files/AssetsBundle/Config/update_res.bytes</code>.</li>
-  <li><b>Sai phiên bản tài nguyên</b> → kiểm tra góc trên trái màn đăng nhập xem đã khớp đúng <code>1.0.200.2011</code> chưa; nếu game đã lên bản mới hơn hãy tải gói mới ở mục Releases.</li>
+  <li><b>Sai phiên bản tài nguyên</b> → kiểm tra góc trên trái màn đăng nhập xem đã khớp đúng <code>1.0.200.2012</code> chưa; nếu game đã lên bản mới hơn hãy tải gói mới ở mục Releases.</li>
 </ul>
 </details>
 
